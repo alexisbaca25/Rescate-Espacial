@@ -1,0 +1,42 @@
+name: robots_revolution
+description: Fixed selection & return logic
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.5
+  audioplayers: ^5.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/space_bg_realistic.png
+    - assets/images/ship_realistic_1.png
+    - assets/images/ship_glow.png
+    - assets/images/ship_trail.png
+    - assets/images/labA_realistic.png
+    - assets/images/labB_realistic.png
+    - assets/images/robot_px_1.png
+    - assets/images/robot_px_2.png
+    - assets/images/robot_px_3.png
+    - assets/images/scientist_px_1.png
+    - assets/images/scientist_px_2.png
+    - assets/images/scientist_px_3.png
+    - assets/images/imagen_fondo.jpg
+    - assets/sounds/quack.wav
+    - assets/sounds/victory.wav
+    - assets/sounds/cancion_fondo.mp3
+    - assets/sounds/abducir.wav
+    - assets/sounds/expulsar.wav
+
+   
